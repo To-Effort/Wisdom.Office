@@ -1,8 +1,8 @@
 using System;
 using System.IO;
 using System.Linq;
-using Wisdom.Excel;
-using Wisdom.Office.Core;
+using Vantoris.Excel;
+using Vantoris.Office.Core;
 
 internal static class Program
 {

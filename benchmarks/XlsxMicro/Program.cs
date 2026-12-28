@@ -2,8 +2,8 @@ using System;
 using System.Diagnostics;
 using System.Globalization;
 using System.IO;
-using Wisdom.Excel;
-using Wisdom.Office.Core;
+using Vantoris.Excel;
+using Vantoris.Office.Core;
 
 internal static class XlsxMicro
 {

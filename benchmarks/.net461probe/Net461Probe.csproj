@@ -10,8 +10,8 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\..\src\Wisdom.Excel\Wisdom.Excel.csproj" />
-    <ProjectReference Include="..\..\src\Wisdom.Office.Core\Wisdom.Office.Core.csproj" />
+    <ProjectReference Include="..\..\src\Vantoris.Excel\Vantoris.Excel.csproj" />
+    <ProjectReference Include="..\..\src\Vantoris.Office.Core\Vantoris.Office.Core.csproj" />
   </ItemGroup>
 
 </Project>

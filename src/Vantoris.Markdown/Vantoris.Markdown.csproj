@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFrameworks>net461;netstandard2.0;net7.0;net8.0;net9.0;net10.0</TargetFrameworks>
+    <RootNamespace>Vantoris.Markdown</RootNamespace>
+    <AssemblyName>Vantoris.Markdown</AssemblyName>
+    <Description>自研 Markdown 解析与渲染，接入统一文档模型。Self-contained Markdown parser and renderer bridged into the unified document model.</Description>
+    <IsPackable>true</IsPackable>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Vantoris.Office.Core\Vantoris.Office.Core.csproj" />
+  </ItemGroup>
+</Project>

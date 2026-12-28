@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <RootNamespace>Vantoris.Sample.Pdf</RootNamespace>
+    <AssemblyName>Vantoris.Sample.Pdf</AssemblyName>
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\Vantoris.Pdf\Vantoris.Pdf.csproj" />
+    <ProjectReference Include="..\..\src\Vantoris.Office\Vantoris.Office.csproj" />
+  </ItemGroup>
+</Project>

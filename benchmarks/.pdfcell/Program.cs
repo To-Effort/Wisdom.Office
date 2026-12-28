@@ -4,10 +4,10 @@ using System.Diagnostics;
 using System.Globalization;
 using System.IO;
 using System.Linq;
-using Wisdom.Excel;
-using Wisdom.Office;
-using Wisdom.Office.Core;
-using Wisdom.Pdf;
+using Vantoris.Excel;
+using Vantoris.Office;
+using Vantoris.Office.Core;
+using Vantoris.Pdf;
 
 internal static class Program
 {

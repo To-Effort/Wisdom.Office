@@ -1,4 +1,4 @@
-# Wisdom.Office
+# Vantoris.Office
 
 纯 C# 自研的 Office 文档读写与转换库，覆盖 **PDF、Word、Excel、PowerPoint、Markdown**，不依赖 Microsoft Office、WPS 或任何第三方 NuGet 组件。
 
@@ -24,7 +24,7 @@
 `OfficeFileFormats.Detect` 基于文件内容签名判断格式，不依赖扩展名：
 
 ```csharp
-using Wisdom.Office;
+using Vantoris.Office;
 
 OfficeFileFormat format = OfficeFileFormats.Detect("input.bin");
 // Pdf / Docx / Doc / Xlsx / Xls / Pptx / Unknown
@@ -37,17 +37,17 @@ Markdown 是纯文本、没有文件头签名，只能由 `OfficeFile.Load(path)
 ## 构建与测试
 
 ```bash
-dotnet build Wisdom.Office.sln -c Release
+dotnet build Vantoris.Office.sln -c Release
 
 # net8.0
-dotnet run --project tests/Wisdom.Office.Tests/Wisdom.Office.Tests.csproj -f net8.0
+dotnet run --project tests/Vantoris.Office.Tests/Vantoris.Office.Tests.csproj -f net8.0
 
 # .NET Framework 4.6.1（Windows，直接跑生成的 exe）
-dotnet build tests/Wisdom.Office.Tests/Wisdom.Office.Tests.csproj -c Release -f net461
-"tests/Wisdom.Office.Tests/bin/Release/net461/Wisdom.Office.Tests.exe"
+dotnet build tests/Vantoris.Office.Tests/Vantoris.Office.Tests.csproj -c Release -f net461
+"tests/Vantoris.Office.Tests/bin/Release/net461/Vantoris.Office.Tests.exe"
 ```
 
-测试输出位于 `tests/Wisdom.Office.Tests/out/`。测试覆盖 PDF 生成与回读、DOCX/XLSX 往返、PPTX 往返（版式占位符、备注、切换、表格与图片）、Markdown 解析与渲染（front-matter、GFM 表格、任务列表、HTML 出口）、模板填充、真实 `.doc`/`.xls` 样本解析、格式转换、报表导出（财务报表、看板图表、检验报告、考勤明细等真实版式），以及 OOXML 内容类型、关系目标和 XML 合法性校验。同一套断言在 `net8.0` 与 `net461` 上各跑一遍，用于保证跨框架行为一致。
+测试输出位于 `tests/Vantoris.Office.Tests/out/`。测试覆盖 PDF 生成与回读、DOCX/XLSX 往返、PPTX 往返（版式占位符、备注、切换、表格与图片）、Markdown 解析与渲染（front-matter、GFM 表格、任务列表、HTML 出口）、模板填充、真实 `.doc`/`.xls` 样本解析、格式转换、报表导出（财务报表、看板图表、检验报告、考勤明细等真实版式），以及 OOXML 内容类型、关系目标和 XML 合法性校验。同一套断言在 `net8.0` 与 `net461` 上各跑一遍，用于保证跨框架行为一致。
 
 ## 各库说明文档
 
@@ -55,13 +55,13 @@ dotnet build tests/Wisdom.Office.Tests/Wisdom.Office.Tests.csproj -c Release -f 
 
 | 包 | 说明文档 | 内容 |
 | --- | --- | --- |
-| `Wisdom.Office` | [src/Wisdom.Office/README.md](src/Wisdom.Office/README.md) | 统一门面、格式检测与互转、`Report` 报表导出、`WorkbookLayoutOptions` |
-| `Wisdom.Office.Core` | [src/Wisdom.Office.Core/README.md](src/Wisdom.Office.Core/README.md) | 统一文档模型、工作簿模型、模板引擎、OLE2 与 ZIP 基础设施 |
-| `Wisdom.Pdf` | [src/Wisdom.Pdf/README.md](src/Wisdom.Pdf/README.md) | PDF 生成与排版、字体嵌入与子集化、解析与文本/表格提取、读取上限 |
-| `Wisdom.Word` | [src/Wisdom.Word/README.md](src/Wisdom.Word/README.md) | DOCX/DOTX/RTF/HTML/ODT/TXT 读写、`.doc` 读取、模板填充、邮件合并区域、自定义属性、标签纸 / 信封、修订跟踪、SmartArt / 数字签名检查、文档整理 / 校验 / 差异 / 统计 |
-| `Wisdom.Excel` | [src/Wisdom.Excel/README.md](src/Wisdom.Excel/README.md) | XLSX 读写、样式与数字格式、图表 / 条件格式 / 图片、模板填充、`.xls` 读取 |
-| `Wisdom.Ppt` | [src/Wisdom.Ppt/README.md](src/Wisdom.Ppt/README.md) | 演示模型与版式占位符、PPTX 读写、表格 / 图片 / 自选图形 / 备注 / 切换动画 |
-| `Wisdom.Markdown` | [src/Wisdom.Markdown/README.md](src/Wisdom.Markdown/README.md) | Markdown 解析、语法覆盖、HTML 渲染与安全策略、文档模型回写 |
+| `Vantoris.Office` | [src/Vantoris.Office/README.md](src/Vantoris.Office/README.md) | 统一门面、格式检测与互转、`Report` 报表导出、`WorkbookLayoutOptions` |
+| `Vantoris.Office.Core` | [src/Vantoris.Office.Core/README.md](src/Vantoris.Office.Core/README.md) | 统一文档模型、工作簿模型、模板引擎、OLE2 与 ZIP 基础设施 |
+| `Vantoris.Pdf` | [src/Vantoris.Pdf/README.md](src/Vantoris.Pdf/README.md) | PDF 生成与排版、字体嵌入与子集化、解析与文本/表格提取、读取上限 |
+| `Vantoris.Word` | [src/Vantoris.Word/README.md](src/Vantoris.Word/README.md) | DOCX/DOTX/RTF/HTML/ODT/TXT 读写、`.doc` 读取、模板填充、邮件合并区域、自定义属性、标签纸 / 信封、修订跟踪、SmartArt / 数字签名检查、文档整理 / 校验 / 差异 / 统计 |
+| `Vantoris.Excel` | [src/Vantoris.Excel/README.md](src/Vantoris.Excel/README.md) | XLSX 读写、样式与数字格式、图表 / 条件格式 / 图片、模板填充、`.xls` 读取 |
+| `Vantoris.Ppt` | [src/Vantoris.Ppt/README.md](src/Vantoris.Ppt/README.md) | 演示模型与版式占位符、PPTX 读写、表格 / 图片 / 自选图形 / 备注 / 切换动画 |
+| `Vantoris.Markdown` | [src/Vantoris.Markdown/README.md](src/Vantoris.Markdown/README.md) | Markdown 解析、语法覆盖、HTML 渲染与安全策略、文档模型回写 |
 
 ## 使用教程
 
@@ -69,25 +69,25 @@ dotnet build tests/Wisdom.Office.Tests/Wisdom.Office.Tests.csproj -c Release -f 
 
 | 包 | 教程 | 你会做出什么 |
 | --- | --- | --- |
-| `Wisdom.Office` | [docs/Wisdom.Office.Tutorial.md](docs/Wisdom.Office.Tutorial.md) | 一份报表导出 DOCX / XLSX / PDF，再读回、互转、落盘 |
-| `Wisdom.Office.Core` | [docs/Wisdom.Office.Core.Tutorial.md](docs/Wisdom.Office.Core.Tutorial.md) | 手工搭带页眉页脚与合并单元的文档模型、模板上下文、直接用 OLE2 / ZIP / 压缩工具 |
-| `Wisdom.Pdf` | [docs/Wisdom.Pdf.Tutorial.md](docs/Wisdom.Pdf.Tutorial.md) | 长表格分页 PDF、字体解析与子集化、解析回读与提取表格 |
-| `Wisdom.Word` | [docs/Wisdom.Word.Tutorial.md](docs/Wisdom.Word.Tutorial.md) | 脏草稿批量整理成规范文档、模板填充与邮件合并、全格式互转、修订接受/拒绝、SmartArt / 数字签名检查、自定义属性与标签纸 / 信封、一致性校验与两版差异 |
-| `Wisdom.Excel` | [docs/Wisdom.Excel.Tutorial.md](docs/Wisdom.Excel.Tutorial.md) | 带样式与数字格式的台账、图表 / 条件格式 / 图片、模板填充、读真实报表与 `.xls` |
-| `Wisdom.Ppt` | [docs/Wisdom.Ppt.Tutorial.md](docs/Wisdom.Ppt.Tutorial.md) | 版式占位符搭出的汇报稿、表格 / 图片 / 自选图形 / 备注 / 切换，读回与导出 PDF / Word |
-| `Wisdom.Markdown` | [docs/Wisdom.Markdown.Tutorial.md](docs/Wisdom.Markdown.Tutorial.md) | 一份 Markdown 解析成文档模型、渲染 HTML 片段、导出 PDF / DOCX / PPTX 与回写 Markdown |
+| `Vantoris.Office` | [docs/Vantoris.Office.Tutorial.md](docs/Vantoris.Office.Tutorial.md) | 一份报表导出 DOCX / XLSX / PDF，再读回、互转、落盘 |
+| `Vantoris.Office.Core` | [docs/Vantoris.Office.Core.Tutorial.md](docs/Vantoris.Office.Core.Tutorial.md) | 手工搭带页眉页脚与合并单元的文档模型、模板上下文、直接用 OLE2 / ZIP / 压缩工具 |
+| `Vantoris.Pdf` | [docs/Vantoris.Pdf.Tutorial.md](docs/Vantoris.Pdf.Tutorial.md) | 长表格分页 PDF、字体解析与子集化、解析回读与提取表格 |
+| `Vantoris.Word` | [docs/Vantoris.Word.Tutorial.md](docs/Vantoris.Word.Tutorial.md) | 脏草稿批量整理成规范文档、模板填充与邮件合并、全格式互转、修订接受/拒绝、SmartArt / 数字签名检查、自定义属性与标签纸 / 信封、一致性校验与两版差异 |
+| `Vantoris.Excel` | [docs/Vantoris.Excel.Tutorial.md](docs/Vantoris.Excel.Tutorial.md) | 带样式与数字格式的台账、图表 / 条件格式 / 图片、模板填充、读真实报表与 `.xls` |
+| `Vantoris.Ppt` | [docs/Vantoris.Ppt.Tutorial.md](docs/Vantoris.Ppt.Tutorial.md) | 版式占位符搭出的汇报稿、表格 / 图片 / 自选图形 / 备注 / 切换，读回与导出 PDF / Word |
+| `Vantoris.Markdown` | [docs/Vantoris.Markdown.Tutorial.md](docs/Vantoris.Markdown.Tutorial.md) | 一份 Markdown 解析成文档模型、渲染 HTML 片段、导出 PDF / DOCX / PPTX 与回写 Markdown |
 
-想先看"我的需求该从哪个入口进来"，读[《零依赖 C# Office 库到底怎么用——四个场景讲透 Wisdom.Office》](docs/Wisdom.Office.功能导读.md)：按报表导出、文档互转、模板填充、通用文档模型四个场景组织，含选型规则、默认值清单、安全上限与十一条实测出来的行为。
+想先看"我的需求该从哪个入口进来"，读[《零依赖 C# Office 库到底怎么用——四个场景讲透 Vantoris.Office》](docs/Vantoris.Office.功能导读.md)：按报表导出、文档互转、模板填充、通用文档模型四个场景组织，含选型规则、默认值清单、安全上限与十一条实测出来的行为。
 
 ## 安装（NuGet）
 
-> 七个包当前同为 `1.0.3`，版本号齐步前进；门面包 `Wisdom.Office` 会把六个依赖按同一版本递传下来，所以 `dotnet add package Wisdom.Office` 一条命令即可。引用门面包 `Wisdom.Office` 即可获得全部能力；只需要单一格式时可只装 `Wisdom.Word`、`Wisdom.Excel`、`Wisdom.Ppt`、`Wisdom.Pdf`、`Wisdom.Markdown` 或 `Wisdom.Office.Core`。
+> 七个包当前同为 `1.0.3`，版本号齐步前进；门面包 `Vantoris.Office` 会把六个依赖按同一版本递传下来，所以 `dotnet add package Vantoris.Office` 一条命令即可。引用门面包 `Vantoris.Office` 即可获得全部能力；只需要单一格式时可只装 `Vantoris.Word`、`Vantoris.Excel`、`Vantoris.Ppt`、`Vantoris.Pdf`、`Vantoris.Markdown` 或 `Vantoris.Office.Core`。
 
 ```bash
-dotnet add package Wisdom.Office
+dotnet add package Vantoris.Office
 
 # 或指定版本
-dotnet add package Wisdom.Office --version 1.0.3
+dotnet add package Vantoris.Office --version 1.0.3
 ```
 
 ## 支持的运行环境
@@ -115,12 +115,12 @@ dotnet add package Wisdom.Office --version 1.0.3
 
 ## 快速开始
 
-安装 `Wisdom.Office` 包后即可使用（下面各示例的 `using` 已标注所需命名空间）。
+安装 `Vantoris.Office` 包后即可使用（下面各示例的 `using` 已标注所需命名空间）。
 
 ### 统一读取、检测与保存
 
 ```csharp
-using Wisdom.Office;
+using Vantoris.Office;
 
 OfficeFile file = OfficeFile.Load("input.xlsx");
 
@@ -143,7 +143,7 @@ file.Save("copy.xlsx");
 ### 格式互转
 
 ```csharp
-using Wisdom.Office;
+using Vantoris.Office;
 
 // DOCX -> PDF
 OfficeConverter.Convert("report.docx", "report.pdf");
@@ -186,13 +186,13 @@ OfficeConverter.Convert("deck.pptx", "deck.docx");
 
 ```csharp
 using System;
-using Wisdom.Office;
-using Wisdom.Office.Core;
+using Vantoris.Office;
+using Vantoris.Office.Core;
 
 Report report = new Report("季度销售报表");
 report.Subtitle = "2026 年第三季度";
-report.Author = "Wisdom.Office";
-report.FooterText = "Wisdom.Office 自动生成";
+report.Author = "Vantoris.Office";
+report.FooterText = "Vantoris.Office 自动生成";
 report.GeneratedAt = new DateTime(2026, 10, 20, 9, 30, 0);
 
 ReportTable table = report.AddTable("产品销售明细");
@@ -220,8 +220,8 @@ byte[] xlsx = report.ToExcel();
 ### Excel 读写
 
 ```csharp
-using Wisdom.Excel;
-using Wisdom.Office.Core;
+using Vantoris.Excel;
+using Vantoris.Office.Core;
 
 OfficeWorkbook workbook = new OfficeWorkbook();
 workbook.Metadata.Title = "销售数据";
@@ -260,8 +260,8 @@ Console.WriteLine(loaded.Worksheets[0].GetCell(2, 2).Value);
 图表、条件格式和锚定图片随 `XlsxWriter` 一起写出，`XlsxReader` 回读时同样还原，因此可以「加载 → 修改 → 保存」而不丢装饰：
 
 ```csharp
-using Wisdom.Excel;
-using Wisdom.Office.Core;
+using Vantoris.Excel;
+using Vantoris.Office.Core;
 
 OfficeWorkbook workbook = new OfficeWorkbook();
 Worksheet sheet = workbook.AddWorksheet("看板");
@@ -316,9 +316,9 @@ Console.WriteLine(loaded.Worksheets[0].Charts[0].Series[0].ValueRange); // 看�
 幻灯片模型同样以磅为单位（`Widescreen()` 为 960 x 540），`AddSlide(版式)` 按版式生成占位符，`AddSlide()` 不带参数得到完全自由定位的空白页。
 
 ```csharp
-using Wisdom.Office;
-using Wisdom.Office.Core;
-using Wisdom.Ppt;
+using Vantoris.Office;
+using Vantoris.Office.Core;
+using Vantoris.Ppt;
 
 OfficePresentation presentation = OfficePresentation.Widescreen();
 presentation.Metadata.Title = "季度经营回顾";
@@ -358,9 +358,9 @@ OfficeConverter.Convert("review.pptx", "review.docx");
 
 ```csharp
 using System.IO;
-using Wisdom.Office;
-using Wisdom.Office.Core;
-using Wisdom.Markdown;
+using Vantoris.Office;
+using Vantoris.Office.Core;
+using Vantoris.Markdown;
 
 string text = File.ReadAllText("article.md", Encoding.UTF8);
 
@@ -400,9 +400,9 @@ E6: {{/each}}
 ```
 
 ```csharp
-using Wisdom.Excel;
-using Wisdom.Office.Core;
-using Wisdom.Word;
+using Vantoris.Excel;
+using Vantoris.Office.Core;
+using Vantoris.Word;
 
 TemplateContext context = new TemplateContext();
 context["customerName"] = "示例客户";
@@ -430,7 +430,7 @@ TemplateOptions options = new TemplateOptions
 ### PDF 解析
 
 ```csharp
-using Wisdom.Pdf;
+using Vantoris.Pdf;
 
 PdfDocument pdf = PdfDocument.Load("input.pdf");
 Console.WriteLine(pdf.PageCount);
@@ -450,8 +450,8 @@ OfficeDocument document = pdf.ToOfficeDocument();
 ### 直接用统一模型生成 PDF/Word
 
 ```csharp
-using Wisdom.Office;
-using Wisdom.Office.Core;
+using Vantoris.Office;
+using Vantoris.Office.Core;
 
 OfficeDocument document = new OfficeDocument();
 document.Metadata.Title = "示例文档";
@@ -499,7 +499,7 @@ OfficeConverter.ToWord(document, "document.docx");
 - **跨框架行为统一（缺陷修复）**：`net461` 的 `ZipArchive` 延迟解析中央目录，损坏的 OOXML 条目名会在无关调用点抛 `ArgumentException`，绕过读取器的 `catch (IOException)`。新增 `PackageArchive.OpenForRead` 立即物化中央目录并把这类异常统一收敛为 `InvalidDataException`，已应用于 XLSX/DOCX 读取、DOCX 模板填充与格式检测四处入口；端到端测试套件同时新增 `net461` 目标并验证通过。
 - **Excel 装饰对象**：原生图表（柱/条/折/面积/饼/环/堆积）、条件格式（数据条、色阶、图标集、数值比较高亮，含 `dxf` 差量样式）、锚定图片，写出与回读双向支持。
 - **Excel → PDF/Word 排版保真**：数字格式分节（正;负;零;文本）、`ShowZeros`、打印区域、按分带裁剪与标识列重复、列宽不足时按 Excel 规则输出 `####`（可用 `WorkbookLayoutOptions.EmulateNumberOverflow` 关闭）。
-- **新增两个包**：`Wisdom.Ppt` 负责 PresentationML 读写（七种版式与占位符、富文本段落、表格含行列合并、图片与替代文字、十种自选图形、背景色、备注与五种切换效果），`Wisdom.Markdown` 负责 Markdown ↔ 统一文档模型 ↔ HTML（CommonMark 主体 + GFM 管道表格与任务列表、front-matter、等宽代码块、危险协议链接降级）。两者与门面包一同汇入 `OfficeDocument`，因此 Markdown / PPTX 与 PDF / DOCX / XLSX 之间可以互转。
+- **新增两个包**：`Vantoris.Ppt` 负责 PresentationML 读写（七种版式与占位符、富文本段落、表格含行列合并、图片与替代文字、十种自选图形、背景色、备注与五种切换效果），`Vantoris.Markdown` 负责 Markdown ↔ 统一文档模型 ↔ HTML（CommonMark 主体 + GFM 管道表格与任务列表、front-matter、等宽代码块、危险协议链接降级）。两者与门面包一同汇入 `OfficeDocument`，因此 Markdown / PPTX 与 PDF / DOCX / XLSX 之间可以互转。
 - **真实报表回归测试**：新增财务报表、数据看板、检验/审核报告、考勤明细等版式的端到端断言，修复跨页合并表头重复、行跨度原子拆分与空页问题。
 - **文档**：七个包各附一份说明文档（同时作为包内 README），本文件更新为 1.0 的框架矩阵与安装说明。
 - **许可证**：MIT。

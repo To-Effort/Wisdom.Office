@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <RootNamespace>Vantoris.Sample.Excel</RootNamespace>
+    <AssemblyName>Vantoris.Sample.Excel</AssemblyName>
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\Vantoris.Excel\Vantoris.Excel.csproj" />
+    <ProjectReference Include="..\..\src\Vantoris.Office\Vantoris.Office.csproj" />
+  </ItemGroup>
+</Project>

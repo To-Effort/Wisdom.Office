@@ -11,12 +11,12 @@ using System.Runtime;
 using System.Text;
 using System.Threading;
 using System.Threading.Tasks;
-using Wisdom.Excel;
-using Wisdom.Office;
-using Wisdom.Office.Core;
-using Wisdom.Pdf;
-using Wisdom.Ppt;
-using Wisdom.Word;
+using Vantoris.Excel;
+using Vantoris.Office;
+using Vantoris.Office.Core;
+using Vantoris.Pdf;
+using Vantoris.Ppt;
+using Vantoris.Word;
 
 internal static class Program
 {
@@ -71,11 +71,11 @@ internal static class Program
             results.Add(Run("pdf    read ", dop, 8, i => { PdfDocument d = PdfDocument.Load(pdfPath); Require(d.Pages.Count >= 1); }, null));
             results.Add(Run("pdf  convert", dop, 3, i => { byte[] bytes = OfficeConverter.ToPdf(wordDoc); Require(bytes.Length > 1000); }, null));
 
-            results.Add(Run("mark   html ", dop, 30, i => { string html = Wisdom.Markdown.Markdown.ToHtml(markdown); Require(html.Length > 1000); }, null));
+            results.Add(Run("mark   html ", dop, 30, i => { string html = Vantoris.Markdown.Markdown.ToHtml(markdown); Require(html.Length > 1000); }, null));
             results.Add(Run("mark roundtrp", dop, 15, i =>
             {
-                OfficeDocument doc = Wisdom.Markdown.Markdown.ToDocument(markdown);
-                string back = Wisdom.Markdown.Markdown.ToMarkdown(doc);
+                OfficeDocument doc = Vantoris.Markdown.Markdown.ToDocument(markdown);
+                string back = Vantoris.Markdown.Markdown.ToMarkdown(doc);
                 Require(back.Length > 1000);
             }, null));
 

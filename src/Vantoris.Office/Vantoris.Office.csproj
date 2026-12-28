@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFrameworks>net461;netstandard2.0;net7.0;net8.0;net9.0;net10.0</TargetFrameworks>
+    <RootNamespace>Vantoris.Office</RootNamespace>
+    <AssemblyName>Vantoris.Office</AssemblyName>
+    <Description>Word/Excel/PowerPoint/PDF/Markdown 统一读写与转换门面。Unified facade for reading, writing and converting Word, Excel, PowerPoint, PDF and Markdown files.</Description>
+    <IsPackable>true</IsPackable>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Vantoris.Office.Core\Vantoris.Office.Core.csproj" />
+    <ProjectReference Include="..\Vantoris.Pdf\Vantoris.Pdf.csproj" />
+    <ProjectReference Include="..\Vantoris.Word\Vantoris.Word.csproj" />
+    <ProjectReference Include="..\Vantoris.Excel\Vantoris.Excel.csproj" />
+    <ProjectReference Include="..\Vantoris.Ppt\Vantoris.Ppt.csproj" />
+    <ProjectReference Include="..\Vantoris.Markdown\Vantoris.Markdown.csproj" />
+  </ItemGroup>
+</Project>

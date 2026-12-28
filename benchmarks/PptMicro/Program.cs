@@ -3,11 +3,11 @@ using System.Collections.Generic;
 using System.Diagnostics;
 using System.Globalization;
 using System.IO;
-using Wisdom.Office.Core;
-using Wisdom.Ppt;
+using Vantoris.Office.Core;
+using Vantoris.Ppt;
 
 // PPT 侧复杂效果覆盖面探测 + 写出/读取性能基准。
-// Probes the complex-effect coverage of Wisdom.Ppt and benchmarks write/read throughput.
+// Probes the complex-effect coverage of Vantoris.Ppt and benchmarks write/read throughput.
 internal static class PptMicro
 {
     private static readonly SlideTransitionKind[] Transitions =

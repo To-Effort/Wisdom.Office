@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFrameworks>net461;netstandard2.0;net7.0;net8.0;net9.0;net10.0</TargetFrameworks>
+    <RootNamespace>Vantoris.Ppt</RootNamespace>
+    <AssemblyName>Vantoris.Ppt</AssemblyName>
+    <Description>自研 PPTX 演示文稿读写。Self-contained PPTX presentation reader and writer.</Description>
+    <IsPackable>true</IsPackable>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Vantoris.Office.Core\Vantoris.Office.Core.csproj" />
+  </ItemGroup>
+</Project>

@@ -6,16 +6,16 @@
     <Deterministic>true</Deterministic>
     <GenerateDocumentationFile>true</GenerateDocumentationFile>
     <NoWarn>$(NoWarn);CS0618;CS0649</NoWarn>
-    <Authors>Wisdom</Authors>
-    <Company>Wisdom</Company>
-    <Product>Wisdom.Office</Product>
+    <Authors>Vantoris</Authors>
+    <Company>Vantoris</Company>
+    <Product>Vantoris.Office</Product>
     <Version>1.0.3</Version>
     <!-- NuGet 打包公共元数据 -->
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
-    <PackageProjectUrl>https://github.com/To-Effort/Wisdom.Office</PackageProjectUrl>
-    <RepositoryUrl>https://github.com/To-Effort/Wisdom.Office.git</RepositoryUrl>
+    <PackageProjectUrl>https://github.com/To-Effort/Vantoris.Office</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/To-Effort/Vantoris.Office.git</RepositoryUrl>
     <RepositoryType>git</RepositoryType>
-    <Copyright>Copyright (c) 2026 Wisdom</Copyright>
+    <Copyright>Copyright (c) 2026 Vantoris</Copyright>
     <PackageTags>Office;Word;Excel;Pdf;Docx;Xlsx;OpenXml;Report</PackageTags>
     <PackageReadmeFile>README.md</PackageReadmeFile>
     <IncludeSymbols>true</IncludeSymbols>

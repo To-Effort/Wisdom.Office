@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <!-- 性能测量必须用 Release，且禁止内联/预热裁剪造成的抖动 -->
+    <Optimize>true</Optimize>
+    <IsPackable>false</IsPackable>
+    <GenerateDocumentationFile>false</GenerateDocumentationFile>
+    <AssemblyName>Vantoris.Benchmarks</AssemblyName>
+    <RootNamespace>Vantoris.Benchmarks</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\Vantoris.Office\Vantoris.Office.csproj" />
+    <ProjectReference Include="..\..\src\Vantoris.Excel\Vantoris.Excel.csproj" />
+    <ProjectReference Include="..\..\src\Vantoris.Word\Vantoris.Word.csproj" />
+    <ProjectReference Include="..\..\src\Vantoris.Pdf\Vantoris.Pdf.csproj" />
+    <ProjectReference Include="..\..\src\Vantoris.Office.Core\Vantoris.Office.Core.csproj" />
+  </ItemGroup>
+
+</Project>
